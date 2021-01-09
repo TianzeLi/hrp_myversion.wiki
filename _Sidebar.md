@@ -10,7 +10,7 @@
 
 * Hardware
   * Encoder
-  * ![IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
-  * ![GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
-  * ![RGB-D camera](https://github.com/TianzeLi/hrp_myversion/wiki/Realsense-D435)
+  * [IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
+  * [GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
+  * [RGB-D camera](https://github.com/TianzeLi/hrp_myversion/wiki/Realsense-D435)
  
