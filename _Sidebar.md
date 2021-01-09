@@ -1,14 +1,14 @@
-Environment
+### Environment
   * Pi setup
   * Robot startup 
 
-Software
+### Software
   * Kalman filter
   * Image Segmentation
   * Visual SLAM
   * Path-follower
 
-Hardware
+### Hardware
   * Encoder
   * [IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
   * [GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
