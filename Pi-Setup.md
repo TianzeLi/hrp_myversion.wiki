@@ -1,4 +1,10 @@
+Currently we are using one Raspberry Pi 3B+ and one Raspberry Pi 4B (8G RAM) as the processors. We choose ROS Kinetic for its most complete supported packages and for its correspondence to the Ubuntu 16.04, which is my laptop OS. For discussion of another setup, see page ![A different setting](https://github.com/TianzeLi/hrp_myversion/wiki/A-different-setting)
+
+Nodes with different ROS versions may still be able to communicate if the message definition hasn't changed. md5sum is used to verify that subscribers and publishers are using exactly the same message definitions.
+
+
 ### RPi3
+We use RPi 3 for lower level processing, including 
 Lubuntu 
 
 ### RPi4
