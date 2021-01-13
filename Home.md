@@ -24,6 +24,7 @@ For a list of available resources, see [Resource list](https://github.com/Tianze
 ### Environment
   * [Pi setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-Setup) 
   * [Installation](https://github.com/TianzeLi/hrp_myversion/wiki/Installation)
+  * [Network setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-network)
   * [A different setting](https://github.com/TianzeLi/hrp_myversion/wiki/A-different-setting)
 
 ### Software
