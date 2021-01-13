@@ -1,4 +1,4 @@
-Here we list the dependencies. 
+Here we list the dependencies and related installation steps. 
 
 In Ubuntu 16.04, all the packages listed are available in binary form, so that can be installed via `sudo apt install <package_name>`.
 
