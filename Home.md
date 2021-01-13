@@ -22,6 +22,7 @@ The software is developed with ROS Kinetic under Linux.
 ### Environment
   * [Pi setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-Setup) 
   * [Installation](https://github.com/TianzeLi/hrp_myversion/wiki/Installation)
+  * [A different setting](https://github.com/TianzeLi/hrp_myversion/wiki/A-different-setting)
 
 ### Software
   * [Kalman filter](https://github.com/TianzeLi/hrp_myversion/wiki/Kalman-filters) 
