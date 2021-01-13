@@ -17,6 +17,8 @@ The hardware setup in this project can be abstracted in the diagram below:
 
 The software is developed with ROS Kinetic under Linux. 
 
+For a list of available resources, see [Resource list](https://github.com/TianzeLi/hrp_myversion/wiki/Resource-list)
+
 ## Contents
 
 ### Environment
