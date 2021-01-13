@@ -19,13 +19,9 @@ The software is developed with ROS Kinetic under Linux.
 
 ## Contents
 
-### Robot startup
-  * [In reality](https://github.com/TianzeLi/hrp_myversion/wiki/Run-in-reality)
-  * [Simulation in Gazebo](https://github.com/TianzeLi/hrp_myversion/wiki/Simulation-in-Gazebo)
-
 ### Environment
   * [Pi setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-Setup) 
-  *  
+  * [Installation](https://github.com/TianzeLi/hrp_myversion/wiki/Installation)
 
 ### Software
   * [Kalman filter](https://github.com/TianzeLi/hrp_myversion/wiki/Kalman-filters) 
@@ -39,3 +35,7 @@ The software is developed with ROS Kinetic under Linux.
   * [IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
   * [GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
   * [RGB-D camera](https://github.com/TianzeLi/hrp_myversion/wiki/Realsense-D435)
+
+### Robot startup
+  * [Simulation in Gazebo](https://github.com/TianzeLi/hrp_myversion/wiki/Simulation-in-Gazebo)
+  * [In reality](https://github.com/TianzeLi/hrp_myversion/wiki/Run-in-reality)
