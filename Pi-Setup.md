@@ -7,7 +7,7 @@ According to the ![ROS distribution guide](http://wiki.ros.org/Distributions):
 
 Nodes with different ROS versions may still be able to communicate if the message definition hasn't changed. md5sum is used to verify that subscribers and publishers are using exactly the same message definitions. **Therefore, the OS chosen for each processor should be able to support the same version of ROS.** 
 
-armhf?
+For the ARM processors of Pi, either the architecture armhf (32 bits) or arm64 (64 bits) can be chosen. In this project, we choose the armhf. 
 
 
 ### RPi3
