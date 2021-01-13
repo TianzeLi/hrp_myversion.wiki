@@ -1,25 +1,41 @@
-Welcome to the hrp_myversion wiki!
+Welcome!
 
-
-The software is developed to run under Linux with Ubuntu 16.04 and ROS Kinetic.
+This project is designed for Huqvarna automower 450x as a trial to replace the underlaid wire boundary.
 
 The [original Husqvarna documentation](https://github.com/HusqvarnaResearch/hrp/blob/master/Startup%20Guide%20HRP.pdf) aims at Automower 430x and was not updated since August 2017, therefore lagged behind its own repository and cannot include the added components in this project. A relatively recent type [Automower 450x](https://www.husqvarna.com/se/produkter/robotgrasklippare/automower-450x/967853021/) is the platform for this project.
-
  
+The localization function is considered an active approach to limit the robot within its operation area. It applies Kalman filters to fuse the sensor outputs and can integrate with the estimated pose from the visual SLAM node. Visual boundary detector to the contrary is considered to be a more passive method to bound the area. It is based on image segmentation via explicit image processing pipelines, that is, no heavy learning method is applied, for convenience and computational efficiency. 
+
+The software is designed under Ubuntu 16.04 and ROS Kinetic. The software architecture is shown below in a conceptual but not strict state machine(not implemented in this project):
+
+![](https://github.com/TianzeLi/hrp_myversion/blob/devel/doc/media/states.svg)
+
+
+The hardware setup in this project can be abstracted in the diagram below:
+
+![](https://github.com/TianzeLi/hrp_myversion/blob/devel/doc/media/HardwareSetup.svg)
+
+The software is developed with ROS Kinetic under Linux. 
 
 ## Contents
+
+### Robot startup
+  * [In reality](https://github.com/TianzeLi/hrp_myversion/wiki/Run-in-reality)
+  * [Simulation in Gazebo](https://github.com/TianzeLi/hrp_myversion/wiki/Simulation-in-Gazebo)
+
 ### Environment
-  * Pi setup
-  * Robot startup 
+  * [Pi setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-Setup) 
+  *  
 
 ### Software
-  * Kalman filter
-  * Image Segmentation
-  * Visual SLAM
-  * Path-follower
+  * [Kalman filter](https://github.com/TianzeLi/hrp_myversion/wiki/Kalman-filters) 
+  * [Image Segmentation](https://github.com/TianzeLi/hrp_myversion/wiki/Image-segmentation)
+  * [Visual SLAM](https://github.com/TianzeLi/hrp_myversion/wiki/Visual-SLAM)
+  * [Path-follower](https://github.com/TianzeLi/hrp_myversion/wiki/Path-follower)
+  * [Proposed state machine](https://github.com/TianzeLi/hrp_myversion/wiki/Proposed-state-machine)
 
 ### Hardware
-  * Encoder
+  * [Original hardware](https://github.com/TianzeLi/hrp_myversion/wiki/Original-hardware)
   * [IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
   * [GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
   * [RGB-D camera](https://github.com/TianzeLi/hrp_myversion/wiki/Realsense-D435)
