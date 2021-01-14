@@ -27,12 +27,24 @@ If the API is preferred in Python (actually the current repository fetches the G
 
 During this project, we have modified the IMU orientation estimation package `imu_tools` in order that (see details in the [IMU page](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)):
 * Disable the random yaw angle initialization in `imu_filter_madgwick`.
-* Enable a low-pass filter for the accelerometer in `imu_complementary_filter`.
+* Enable a low-pass filter for the accelerometer and magnetometer in `imu_complementary_filter`.
   
 Therefore if you need the added features, you should clone [my version of the imu_tools repository](https://github.com/TianzeLi/imu_tools/tree/kinetic). Make sure that you are running the one you desire, as `imu_tools` is also installed during the Phigets driver installation.
 
 ### Intel Realsense D435
+The D435 driver is divided into two parts, the standalone software development kit (SDK)`librealsense`([github link](https://github.com/IntelRealSense/librealsense)) and its ROS interface `realsense-ros`([github link](https://github.com/IntelRealSense/realsense-ros)).
+
+Binary files are available on Ubuntu, however not on Debian Buster, in which case we need to compile from source. To simplify the procedure, to install the SDK, we can run the [working script](https://github.com/frank26080115/HandHeld3DScanner/blob/master/handheld3dscanner/build_librealsense.sh) from Frank Zhao. Please choose the correct version of the SDK by modifying the `gittag` variable in this file.
+
+Note that a known issue regarding the Linux kernel (v4.16 and beyond) is leading to wrong timestamp of the data, and sometimes could lead to a negative time difference between two data. Fortunately on Dec 27th, 2020, it is announced in the [release notes of v2.41.0](https://github.com/IntelRealSense/librealsense/wiki/Release-Notes#release-2410) that this issue is fixed. However due to the late release, we haven't tested if it works fine with our current Pi 4 settings.
+
+Another issue we encountered on Pi 4 is the frame per second (FPS) drop in ROS for both RGB image and the depth image. When both set to 30Hz, which is essential for the visual odometry, the actual frequencies drop to ~15Hz for RGB image and ~6Hz. However in the standalone package, the FPS can reach the set frequency. This issue is probably related to the above kernel issue. 
 
 
 ### rtabmap
+Similar to Realsense, the visual-SLAM package consists a standalone package `rtabmap`([github link](https://github.com/introlab/rtabmap)) and its ROS interface `rtabmap_ros`([github link](https://github.com/introlab/rtabmap_ros)).
+
+The binary files are available in Ubuntu systems, however, again not in Debian Buster so we need to compile again. So far we can have successfully compiled ROS, `librealsense`, and `rtabmap` on Pi 4, with problematic `realsense-ros` and `rtabmap_ros`. Nevertheless, with the installed three, we can still run rtabmap with D435 outside of ROS. Even in this setting, we still experience frame drop.
+
+
 
