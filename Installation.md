@@ -44,7 +44,7 @@ Another issue we encountered on Pi 4 is the frame per second (FPS) drop in ROS f
 ### rtabmap
 Similar to Realsense, the visual-SLAM package consists a standalone package `rtabmap`([github link](https://github.com/introlab/rtabmap)) and its ROS interface `rtabmap_ros`([github link](https://github.com/introlab/rtabmap_ros)).
 
-The binary files are available in Ubuntu systems, however, again not in Debian Buster so we need to compile again. 
+The binary files are available in Ubuntu systems, however, again not in Debian Buster so we need to compile from source, in which case we need to sort out the version of the dependency: `PCL`, `VTK`, `Qt`, `Eigen`, etc. **In light of the dependency complex, we suggest Ubuntu as the OS.**  
 
 So far on Pi 4, the processor assigned for visual processing, we have successfully compiled ROS, `librealsense`, and `rtabmap`, along with problematic `realsense-ros` and `rtabmap_ros`. Nevertheless, with the installed three, we can still run rtabmap with D435 outside of ROS. Even in this setting, we still experience frame drop. 
 
