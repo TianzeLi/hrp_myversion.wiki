@@ -24,7 +24,7 @@ To resolve both requirements on the ROS version and the Pi 4 booting, Raspian Bu
 Note that it is possible to boot a earlier version of Ubuntu on Pi 4, by replacing the boot folder for example, but will prone to errors.
 
 ### Remote access
-I mainly use VNC and SSH. 
+I mainly use SSH and occasionally VNC. 
 Lower level network setup is elaborated in [Pi network](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-network/_edit)
 
 ### Miscellanea
