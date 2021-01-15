@@ -53,7 +53,7 @@ Note that you must ensure that no other service that wants to configure the netw
 
 We use `wpa_supplicant` for client connection. The configuration files are located in /etc/wpa_supplicant/ and saved as a backup in the [network folder](https://github.com/TianzeLi/hrp_myversion/tree/devel/rpi_network) of the repository.
 
-A specific `wpa_supplicant@interface.service` accepts the interface name as an argument and starts the wpa_supplicant daemon for this interface. It reads a /etc/wpa_supplicant/wpa_supplicant-interface.conf configuration file. 
+>A specific `wpa_supplicant@interface.service` accepts the interface name as an argument and starts the wpa_supplicant daemon for this interface. It reads a /etc/wpa_supplicant/wpa_supplicant-interface.conf configuration file. 
 
 The static interfaces are created and saved in `/etc/systemd/network` on Pi 4. Also they are backuped in the [network folder](https://github.com/TianzeLi/hrp_myversion/tree/devel/rpi_network/rpi_host_network) of the repositpry.
 For the interfaces, rules are below: 
