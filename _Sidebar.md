@@ -11,6 +11,7 @@
   * [Visual SLAM](https://github.com/TianzeLi/hrp_myversion/wiki/Visual-SLAM)
   * [Path-follower](https://github.com/TianzeLi/hrp_myversion/wiki/Path-follower)
   * [Proposed state machine](https://github.com/TianzeLi/hrp_myversion/wiki/Proposed-state-machine)
+  * [Comments on the original repository](https://github.com/TianzeLi/hrp_myversion/wiki/Comments--on-the-original-repository)
 
 ### Hardware  
   * [Original hardware](https://github.com/TianzeLi/hrp_myversion/wiki/Original-hardware)
