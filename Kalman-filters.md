@@ -1,8 +1,20 @@
-For sensor fusion, naturally we go after Kalman filters. In ROS, we choose the `robot_localization` package for its made-easy interface for synchronizing and controlling multiple sensor outputs. The disadvantage is that it uses an omnidirectional motion model thus makes the model complex than the simpler differential-drive model.
+For sensor fusion, naturally we go after Kalman filters. For the theory, I humbly refer to the famous book of [Probabilistic Robotics](http://www.probabilistic-robotics.org/).
 
-In order to deal with the changing covariance of the GNSS, we introduce adaptive filtering. Some GNSS can give the covariance estimation, but derived from a different principle. 
+In ROS, we choose the `robot_localization` package ([link](http://wiki.ros.org/robot_localization)) for its made-easy interface for synchronizing and controlling multiple sensor outputs. The disadvantage is that it uses an omnidirectional motion model thus makes it more complex than the simpler differential-drive model. Both EKF and UKF are available in the package. A node called `navsat` is also available for continuously publishing the transform between world frame and local frame to integrate the GNSS measurements. 
 
-For ekf localization using `robot_localization` package. While the yaml file the node refers to is within `am_description` folder.
+An [official tutorial](http://docs.ros.org/en/kinetic/api/robot_localization/html/index.html) is available for this package. 
+
+To launch with the original setup, run:
 ```
 roslaunch robot_localization ekf_template.launch
 ```
+
+In this project, we customized the parameter settings, which are stored in the `am_driver_safe/params` folder. In order to run with the customized parameters: 
+```
+roslaunch am_driver_safe ekf_template.launch
+```
+Also we do not use the `navsat` node in the original `robot_localization` package, and instead draw estimation directly in the global East-North-Up (ENU) frame.
+
+The customized YAML files for this project is in 
+
+In order to deal with the changing covariance of the GNSS, we introduce adaptive filtering. Our selected GNSS do not provide the covariance estimation and even if some other GNSS can estimate the covariance, they are calculated via a different principle. In general, we followed the methods in this page ([link](https://arxiv.org/abs/1702.00884)).  The modified code will be available at [my version](https://github.com/TianzeLi/robot_localization/tree/kinetic-devel) of this package. 
