@@ -14,7 +14,7 @@
   * [Proposed state machine](https://github.com/TianzeLi/hrp_myversion/wiki/Proposed-state-machine)
   * [Comments on the original repository](https://github.com/TianzeLi/hrp_myversion/wiki/Comments--on-the-original-repository)
 
-### Hardware  
+### Hardware and usage
   * [Original hardware](https://github.com/TianzeLi/hrp_myversion/wiki/Original-hardware)
   * [IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
   * [GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
