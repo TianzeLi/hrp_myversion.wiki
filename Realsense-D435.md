@@ -1,8 +1,10 @@
-For Rviz:
+(**_TODO: Need to provide more details in this page._**)
+
+In order to visualize the point-cloud in Rviz:
 ```
 roslaunch realsense2_camera rs_camera.launch filters:=pointcloud enable_infra1:=false enable_infra2:=false
 ```
-For RTAB-Map:
+As input to the visual SLAM package RTAB-Map:
 ```
 roslaunch realsense2_camera rs_camera.launch align_depth:=true
 ```
@@ -14,3 +16,4 @@ To change the camera parameters:
 ```
 rosrun rqt_reconfigure rqt_reconfigure
 ```
+
