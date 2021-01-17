@@ -1,3 +1,4 @@
+### [Home page](https://github.com/TianzeLi/hrp_myversion/wiki)
 
 ### Environment  
   * [Pi setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-Setup) 
