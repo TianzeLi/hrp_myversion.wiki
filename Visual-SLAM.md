@@ -2,7 +2,7 @@
 
 We use the open source visual-SLAM package `rtabmap`, as it has integrated with many mainstream packages and has a good memory management for long operation time.
 
-For an launch at ease, we can follow the recommendation in the [official rtabmap page](http://wiki.ros.org/rtabmap_ros/Tutorials/HandHeldMapping), 
+For an launch at ease, we can follow the recommendation in the [official rtabmap page](http://wiki.ros.org/rtabmap_ros/Tutorials/HandHeldMapping).
 
 To run the rtabmap node
 ``` 
