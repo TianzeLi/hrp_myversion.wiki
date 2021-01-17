@@ -6,7 +6,9 @@ We adopt the OpenCV3 library and code with its python interface, as its librarie
 
 In general, we define and obtain features in the RGB (actually in its equivalent HSV space), pixel location adjacency, texture and depth. With the selected features, we do the clustering with Kmeans. 
 
-The main pipeline is coded in the [boundary_detect.py](https://github.com/TianzeLi/hrp_myversion/blob/master/am_vision/scripts/boundary_detect.py) with moderate comments. We appreciate that all the methods/functions we desired are available in the OpenCV3 library. 
+The main pipeline is coded in the [boundary_detect.py](https://github.com/TianzeLi/hrp_myversion/blob/master/am_vision/scripts/boundary_detect.py) with moderate comments. We appreciate that all the methods/functions we desired are available in the OpenCV3 library. The pipeline here, however only has the standalone version that is not integrated with ROS yet. 
+
+To run the current pipeline, simply run `./am_vision/scripts/boundary_detect.py`
 
 For the samples, p1,2,3,4 in both RGB and depth are recorded during the test in the real scenario. The other two, one from a google image search result and the other from google map street scene.  
 
