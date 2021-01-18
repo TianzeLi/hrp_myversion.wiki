@@ -23,6 +23,8 @@ To resolve both requirements on the ROS version and the Pi 4 booting, Raspian Bu
 
 Note that it is possible to boot a earlier version of Ubuntu on Pi 4, by replacing the boot folder for example, but will prone to errors.
 
+Also a touch screen is installed on Pi 4 now, you can find more detail in its [driver repository](https://github.com/pimoroni/hyperpixel4). Due to an issue, the orientation of the touch is not rotated with the color display, so you need to run the rotate command again or put it in some startup file.
+
 ### Remote access
 I mainly use SSH and occasionally VNC. 
 Lower level network setup is elaborated in [Pi network](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-network/_edit)
