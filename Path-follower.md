@@ -10,3 +10,6 @@ To run the path-follower, launch via:
 ```
 roslaunch am_driver path_follow
 ```
+
+An instance in the simulation:
+![](https://github.com/TianzeLi/hrp_myversion/blob/devel/doc/media/path_follow_simulation.png)
