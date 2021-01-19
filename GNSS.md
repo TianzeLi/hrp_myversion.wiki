@@ -5,3 +5,12 @@ We have chosen the Phidgets GPS mainly because the GPS within the same price ran
 We can launch the GNSS in the `sensors.launch` as well as in the separate `gnss.launch`. Currently we launch separately because we connect the IMU to Pi3 and GNSS to Pi4.
 
 To launch the GNSS, run `roslaunch am_sensors gnss.launch`
+
+
+>GPS signals are in the microwave band and, as such,they can pass through plastic and glass, but are absorbed by water (wood, heavy foliage) and are reflected by many materials.
+
+>Ground planes are an essential part of all antennas.
+
+
+### Potential replacement
+>A GPS receiver capable of Real Time Kinematics(RTK) takes in the normal signals from the Global Navigation Satellite Systems along with a correction stream to achieve 1cm positional accuracy
