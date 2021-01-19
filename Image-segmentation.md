@@ -4,6 +4,8 @@ We develop the image segmentation to detect the boundary of the lawn and dedicat
 
 We adopt the OpenCV3 library and code with its python interface, as its libraries in python will be interpreted in C++ so that the difference in speed is negligible (saw somewhere says the speed drop is around ~4%). The major OpenCV version here is 3, but should not to too hard to transfer to OpenCV 4, if the latter version is installed. 
 
+>Python-OpenCV is just a wrapper around the original C/C++ code. It is normally used for combining best features of both the languages, Performance of C/C++ & Simplicity of Python.
+
 In general, we define and obtain features in the RGB (actually in its equivalent HSV space), pixel location adjacency, texture and depth. With the selected features, we do the clustering with Kmeans. 
 
 The main pipeline is coded in the [boundary_detect.py](https://github.com/TianzeLi/hrp_myversion/blob/master/am_vision/scripts/boundary_detect.py) with moderate comments. We appreciate that all the methods/functions we desired are available in the OpenCV3 library. The pipeline here, however only has the standalone version that is not integrated with ROS yet. 
