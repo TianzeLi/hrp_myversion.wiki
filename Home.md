@@ -4,7 +4,7 @@ This project is designed for Huqvarna automower 450x as a trial to replace the u
 
 The [original Husqvarna documentation](https://github.com/HusqvarnaResearch/hrp/blob/master/Startup%20Guide%20HRP.pdf) aims at Automower 430x and was not updated since August 2017, therefore lagged behind its own repository and cannot include the added components in this project. A relatively recent type [Automower 450x](https://www.husqvarna.com/se/produkter/robotgrasklippare/automower-450x/967853021/) is the platform for this project.
  
-The localization function is considered an active approach to limit the robot within its operation area. It applies Kalman filters to fuse the sensor outputs and can integrate with the estimated pose from the visual SLAM node. Visual boundary detector to the contrary is considered to be a more passive method to bound the area. It is based on image segmentation via explicit image processing pipelines, that is, no heavy learning method is applied, for convenience and computational efficiency. 
+The localization function is considered an active approach to limit the robot within its operation area. It applies Kalman filters to fuse the sensor outputs and can integrate the estimated pose from the visual SLAM node. Visual boundary detector to the contrary is considered to be a more passive method to bound the area. It is based on image segmentation via explicit image processing pipelines, that is, no deep learning method is applied, for computational efficiency and save the training data. 
 
 The software is designed under Ubuntu 16.04 and ROS Kinetic. The software architecture is shown below in a conceptual but not strict state machine(not implemented in this project):
 
@@ -20,6 +20,7 @@ The software is developed with ROS Kinetic under Linux.
 For a list of equipped hardware, see [Resource list](https://github.com/TianzeLi/hrp_myversion/wiki/Resource-list).
 
 ## Contents
+### [Home page](https://github.com/TianzeLi/hrp_myversion/wiki)
 
 ### Environment
   * [Pi setup](https://github.com/TianzeLi/hrp_myversion/wiki/Pi-Setup) 
