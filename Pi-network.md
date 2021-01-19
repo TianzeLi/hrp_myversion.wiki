@@ -1,15 +1,15 @@
 ### Current setup
 The current network setup on Pi 3 and Pi 4 are to fulfill:
-1. During operation, two Pi form a standalone network and Pi4 is concurrently a WiFi hotspot that enables access to this local network. 
+1. During operation, two Pi form a standalone network and Pi4 concurrently offers a WiFi hotspot that enables access to this local network. 
 2. During development, Pi 4 can access the Internet through WiFi while enables Internet access to Pi 3.
 
-Under the current settings, when Pi 4 is booted, the local network (the one with hotspot on Pi 4) is activated by default. We can switch to the client mode (both Pi linked to the Internet) by the below commands:  
+Under the current setting, when Pi 4 is booted, the local network (the one with hotspot on Pi 4) is activated by default. We can switch to the client mode (both Pi linked to the Internet) by the below commands:  
 `sudo systemctl start wpa_supplicant@client.service` 
 
 And switch back with:  
 `sudo systemctl start wpa_supplicant@wlan0.service`
 
-In both modes, two Pi communicate through an Ethernet, which is set to smaller metric. Between the wife network and Ethernet, a bridge is built in Pi4. For convenience in ROS, we allocate static IP address for pi4-network, which has the SSID for wifi "raspKitkat".
+In both modes, two Pi communicate through an Ethernet cable, which has the smaller metric. Between the wife network and Ethernet, a bridge is built in Pi4. For convenience in ROS, we allocate static IP address for pi4-network, which has the SSID for wifi "raspKitkat".
 * Pi4: 192.168.7.4
 * Pi-II: 192.168.7.2
 * laptop (my Thinkpad^^): 192.168.7.7
