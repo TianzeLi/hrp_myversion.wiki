@@ -17,6 +17,8 @@ To change the camera parameters:
 rosrun rqt_reconfigure rqt_reconfigure
 ```
 
+For discussion or comparison of some available mainstream depth cameras with drivers in ROS, see [page](https://www.leorover.tech/post/affordable-3d-cameras-for-ros-developers). 
+
 >Global shutter cameras expose every pixel at the same time. Rolling shutter cameras capture each pixel line at different points in time.
 
 >Stereo vision
