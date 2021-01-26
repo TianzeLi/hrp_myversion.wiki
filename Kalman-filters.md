@@ -2,7 +2,7 @@
 
 For sensor fusion, naturally we go after Kalman filters. For the theory, I humbly refer to the famous book of [Probabilistic Robotics](http://www.probabilistic-robotics.org/).
 
-In ROS, we choose the `robot_localization` package ([link](http://wiki.ros.org/robot_localization)) for its made-easy interface for synchronizing and controlling multiple sensor outputs. The disadvantage is that it uses an omnidirectional motion model thus makes it more complex than the due simpler differential-drive model. Both Extended Kalman Filter (EKF) and Unscented Kalman Filter (UKF) are available in the package. A node called `navsat` is also available for continuously publishing the transform between world frame and local frame to integrate the GNSS measurements. 
+In ROS, we choose the `robot_localization` package ([link](http://wiki.ros.org/robot_localization)) for its made-easy interface for synchronizing and controlling multiple sensor outputs. The disadvantage is that it uses an omnidirectional motion model. However you can always fix the velocity on Y direction as zero to emulate the differential-drive model Both Extended Kalman Filter (EKF) and Unscented Kalman Filter (UKF) are available in the package. A node called `navsat` is also available for continuously publishing the transform between world frame and local frame to integrate the GNSS measurements. 
 
 An [official tutorial](http://docs.ros.org/en/kinetic/api/robot_localization/html/index.html) is available for this package. 
 
