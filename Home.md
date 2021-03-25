@@ -44,3 +44,4 @@ For a list of equipped hardware, see [Resource list](https://github.com/TianzeLi
 ### Robot startup
   * [Simulation in Gazebo](https://github.com/TianzeLi/hrp_myversion/wiki/Simulation-in-Gazebo)
   * [In reality](https://github.com/TianzeLi/hrp_myversion/wiki/Run-in-reality)
+  * [rosbags](https://github.com/TianzeLi/hrp_myversion/wiki/Bag-files)
