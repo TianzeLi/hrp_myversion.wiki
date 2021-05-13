@@ -7,7 +7,7 @@
 ### Our setup
 We have chosen Phidgets IMU due to its balance in performance and cost. We have ordered two to lower the variance in measurements as well as a backup in case one work faulty. 
 
-In general we launch the IMU from `sensors.launch` in `am_sensor`, which first launch CPT filter that calls the IMU API as well as estimates the orientation. The data will by default published in `imu/data` topic and accessed and processed by our own node `imu_process` in `am_sensor` to publish the correct frame name and covariance. 
+In general we launch the IMU from `sensors.launch` in `am_sensor`, which first launch CPT filter that calls the IMU API as well as estimates the orientation. The data will by default published in `imu/data` topic and accessed and processed by our own node `imu_process` in `am_sensor` to publish the correct frame name and covariance. In order to add a low-pass filter for the accelerometer and a high-pass filter for the gyroscope, we have modified the origin `imu_tool` package. 
 
 ### Parameter options
 We list the parameters stored in `sensors.launch`, `imu_<left/right>_cpt.launch` in the following tables separately.
@@ -22,5 +22,5 @@ Parameter | Value
 Note that the parameters in the Nodelet manager, IMU driver are dealing with the raw Phidgets IMU API. Calibrate the compass outdoor if needed. 
 
 
-As mentioned in the [installation page](https://github.com/TianzeLi/hrp_myversion/wiki/Installation), we have modified the dependent `imu_tools` package. 
+
 
