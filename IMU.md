@@ -22,20 +22,20 @@ In the `imu_<left/right>_cpt.launch` :
 
 Parameter | Value
 ----------|-------
-do_bias_estimation | ???(Need to revive my memory, fill in later
-do_adaptive_gain   | ???(Need to revive my memory, fill in later
+do_bias_estimation | If true, update the bias in angular velocity when the sensor is in a steady-state condition.
+do_adaptive_gain   | If true, only correct by accelerometer when the acceleration is smaller than threshold.
 use_mag            | If true, fuse with the compass.
 gain_acc           | Gain in the correction by accelerometer.
 gain_mag           | Gain in the correction by compass.
 fixed_frame        | Name of the fixed frame, use `map` here.
-publish_tf         | If true, publish the tf from ?? to ??
-orientation_stddev | ???(Need to revive my memory, fill in later
+publish_tf         | If true, publish the tf from `fixed_frame` to the IMU frame.
+orientation_stddev | Set the default variance in r,p,y.
 do_acc_lowpass     | If true, apply the low-pass filter on accelerometer.
 do_mag_lowpass     | If true, apply the low-pass filter on compass.
 alpha_acc          | Alpha value in low-pass filter for accelerometer.
 alpha_mag          | Alpha value in low-pass filter for compass.
 
-Note that the parameters in the Nodelet manager, IMU driver are dealing with the raw Phidgets IMU API. Calibrate the compass outdoor if needed. 
+Note that the parameters in the Nodelet manager, IMU driver are dealing with the raw Phidgets IMU API. Calibrate the compass outdoor if needed. For the `do_bias_estimation` and `do_adaptive_gain`, see detail in the paper and the code, could also expose the related parameters for tuning. 
 
 #### Parameters for `imu_process` node
 In the `sensors.launch` :
@@ -51,7 +51,7 @@ publish_rpy                | If true, publish the rpy converted from quaternion.
 do_pub_control             | If true, only publish the IMU output when the velocity is below the threshold.
 trans_velocity_threshold   | Transactional velocity threshold. 
 angular_velocity_threshold | Angular velocity threshold.
-do_covariance_adaption     | ???(Need to revive my memory, fill in later
+do_covariance_adaption     | If ture, increase the covariance when the velocity is higher.
 orientation_stddev_<r/p/y> | Literal meaning.
 
 Note that `frame_name` is essential for the `robot_localization` node, which will transform the estimation from this frame to `base_link`.
