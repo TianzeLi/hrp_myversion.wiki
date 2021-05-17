@@ -1,4 +1,3 @@
-(**_TODO: Need to provide more details in this page._**)
 ### Brief background
 >An IMU, or Inertial Measurement Unit, is a device which combines one or more (typically 3-axis) gyroscope(s) with one or more (typically 3-axis) accelerometer(s) and sometimes a magnetometer. The IMU can report raw sensor data or use an on-board micro-controller to fuse the data from the various sensors, and provide a pretty good idea of angular acceleration, linear acceleration and sometimes compass heading, which is typically used to extrapolate the heading of a robot relative to a known starting location.
 
