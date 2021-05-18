@@ -1,3 +1,4 @@
+### General information
 We have chosen the Phidgets GPS mainly because the GPS within the same price range have very similar specialization, and as we have selected Phidgets IMU, we don't have to deal with more API.
 
 We can launch the GNSS in the `sensors.launch` or with the same content in the separate launch file, `gnss.launch`. Currently we launch separately because we connect the IMU to Pi3 and GNSS to Pi4. 
@@ -23,8 +24,8 @@ Note that the frequency in practice cannot meet our specified value, so that the
 ### Potential replacement
 In order for future consideration, we list the common types of GNSS. 
 
-Type | Precision | Note
------|-----------|-----
+Type | Precision (m) | Note
+-----|---------------|-----
 Nominal GPS (PPS etc.)    | 7 - 15    | Using channel L1 and L2 
 Augmented GPS (WAAS etc.) | 1 - 2     | Aided with mobile base station 
 Differential GPS (DGPS)   | 0.03 - 1  | Nearby base station needed  
