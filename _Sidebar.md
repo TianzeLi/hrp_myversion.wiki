@@ -7,18 +7,18 @@
   * [A different setting](https://github.com/TianzeLi/hrp_myversion/wiki/A-different-setting)
 
 ### Software  
-  * [Kalman filter](https://github.com/TianzeLi/hrp_myversion/wiki/Kalman-filters) 
-  * [Image Segmentation](https://github.com/TianzeLi/hrp_myversion/wiki/Image-segmentation)
-  * [Visual SLAM](https://github.com/TianzeLi/hrp_myversion/wiki/Visual-SLAM)
-  * [Path-follower](https://github.com/TianzeLi/hrp_myversion/wiki/Path-follower)
-  * [Proposed state machine](https://github.com/TianzeLi/hrp_myversion/wiki/Proposed-state-machine)
-  * [Comments on the original repository](https://github.com/TianzeLi/hrp_myversion/wiki/Comments--on-the-original-repository)
+  * [Kalman filter (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Kalman-filters) 
+  * [Image Segmentation (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Image-segmentation)
+  * [Visual SLAM (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Visual-SLAM)
+  * [Path-follower (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Path-follower)
+  * [Proposed state machine (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Proposed-state-machine)
+  * [Comments on the original repository (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Comments--on-the-original-repository)
 
 ### Hardware and usage
   * [Original hardware](https://github.com/TianzeLi/hrp_myversion/wiki/Original-hardware)
   * [IMU](https://github.com/TianzeLi/hrp_myversion/wiki/IMU)
   * [GNSS](https://github.com/TianzeLi/hrp_myversion/wiki/GNSS)
-  * [RGB-D camera](https://github.com/TianzeLi/hrp_myversion/wiki/Realsense-D435)
+  * [RGB-D camera (Revision pending)](https://github.com/TianzeLi/hrp_myversion/wiki/Realsense-D435)
 
 ### Robot startup  
   * [Simulation in Gazebo](https://github.com/TianzeLi/hrp_myversion/wiki/Simulation-in-Gazebo)
