@@ -31,13 +31,9 @@ history_length | If `smooth_lagged_data` is set to true, this parameter specifie
 [sensor]_threshold | expressed as Mahalanobis distances, to control how far away from the current vehicle state a sensor measurement is permitted to be. | ???
 process_noise_covariance | The Q matrix in the prediction step. | ???
 
+#### Note
 The estimated state is published in the `odometry/filtered` topic.
 An extra ROS service `set_pose` enables users can manually set the state of the filter.
-
-
-
-
-
 We do not use the `navsat` node in the original `robot_localization` package, and instead draw estimation directly in the global East-North-Up (ENU) frame according to [REP-105](https://www.ros.org/reps/rep-0105.html). 
 
 
