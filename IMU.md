@@ -44,6 +44,7 @@ Parameter | Value
 topic_name                 | The name of the topic that contains the output from CPT filter.
 frame_name                 | The name of the frame that contains the IMU. 
 pub_test_tf                | If true, publish the pose of `base_link` relative to the IMU.
+publish_enu_tf             | If ture, publish the tf from `map` to the imu to visualize its pose. 
 xyz                        | Relative location of the IMU to `base_link`.
 rpy                        | Relative orientation of the IMU to `base_link`.
 publish_rpy                | If true, publish the rpy converted from quaternion.
