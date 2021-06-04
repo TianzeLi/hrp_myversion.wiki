@@ -6,10 +6,7 @@ The [original Husqvarna documentation](https://github.com/HusqvarnaResearch/hrp/
  
 The localization function is considered an active approach to limit the robot within its operation area. It applies Kalman filters to fuse the sensor outputs and can integrate the estimated pose from the visual SLAM node. Visual boundary detector to the contrary is considered to be a more passive method to bound the area. It is based on image segmentation via explicit image processing pipelines, that is, no deep learning method is applied, for computational efficiency and save the training data. 
 
-The software is designed under Ubuntu 16.04 and ROS Kinetic. The software architecture is shown below in a conceptual but not strict state machine(not implemented in this project):
-
-![](https://github.com/TianzeLi/hrp_myversion/blob/devel/doc/media/states.svg)
-
+The software is designed under Ubuntu 16.04 and ROS Kinetic. 
 
 The hardware setup in this project can be abstracted in the diagram below:
 
