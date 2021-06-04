@@ -3,7 +3,7 @@
 
 >A MEMS (micro-electrical-mechanical system) gyroscope is a device that is used for measuring orientation. Accelerometers can perform a similar function when they are stationary by measuring the components on each axis of Earth's gravitational field. However, if the accelerometer is experiencing acceleration other than gravity it will not be able to distinguish and consequently will not be able to determine orientation. This is where gyroscopes become useful. 
 
-A review of common IMU filters can be find [here](http://www.olliw.eu/2013/imu-data-fusing/#chapter24).
+A review of common IMU filters can be find [here](https://ahrs.readthedocs.io/en/latest/filters.html).
 
 ### Our setup
 We have chosen Phidgets IMU due to its balance in performance and cost. We have ordered two to lower the variance in measurements as well as a backup in case one work faulty. 
