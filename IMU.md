@@ -23,8 +23,8 @@ In the `imu_<left/right>_cpt.launch` :
 
 Parameter | Value
 ----------|-------
-do_bias_estimation | If true, update the bias in angular velocity when the sensor is in a steady-state condition.
-do_adaptive_gain   | If true, only correct by accelerometer when the acceleration is smaller than threshold.
+do_bias_estimation | If true, update the bias in angular velocity when the sensor is in a steady-state condition. Since the steady-state is a requirement but cannot be realized in practice, we have observed that this feature may lead to an estimation that carries a constant rotation, which contradicts with the truth.
+do_adaptive_gain   | If true, only correct by accelerometer when the acceleration is smaller than threshold. 
 use_mag            | If true, fuse with the compass.
 gain_acc           | Gain in the correction by accelerometer.
 gain_mag           | Gain in the correction by compass.
