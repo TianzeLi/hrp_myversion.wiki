@@ -20,3 +20,6 @@ Here we list the recorded bags that might be in need for localization and/or vis
      One lap around the parking lot in simple shape, without vision.
   3. __test_complex_with_vision_20200815.bag__ (???s, 3.1GB)
      One lap around the parking lot in more complex teeth shape, with RGB stream ~???Hz, depth stream ~???Hz.
+
+### Note
+1. As we collected the data over multiple devices, usually from two Pi, yet not aware that the time are not synchronized, therefore timestamps may need to be unified. For synchronizing, refer to `chrony`[(link)](https://answers.ros.org/question/11570/ros-time-across-machines/#17154). As a remedy, we can run the python script `rewrite_bag_stamp.py` in the `test` folder.
