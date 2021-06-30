@@ -29,7 +29,8 @@ two_d_mode   | If true, 0 values will be fused for all 3D variables (Z, roll, pi
 smooth_lagged_data | If true, revert to the last state prior to the lagged measurement, then process all measurements with a older timestamp  until the current time. | ???
 history_length | If `smooth_lagged_data` is set to true, this parameter specifies the number of seconds for which the filter will retain its state and measurement history. | ???
 [sensor]_threshold | expressed as Mahalanobis distances, to control how far away from the current vehicle state a sensor measurement is permitted to be. | ???
-process_noise_covariance | The Q matrix in the prediction step. | ???
+process_noise_covariance | The Q matrix in the prediction step. | ??
+[sensor]_rejection_threshold | Computed as `distance = sqrt( (x_measured - x_state)^2 / x_variance )`
 
 #### Note
 The estimated state is published in the `odometry/filtered` topic.
